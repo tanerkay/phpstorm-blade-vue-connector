@@ -2,6 +2,14 @@
 
 ## [Unreleased]
 
+## [0.1.1] - 2026-12-01
+
+### Fixed
+
+- Deprecated `DynamicBundle` constructor usage, reported by the Plugin Verifier from 2026.3.
+
+## [0.1.0] - 2026-09-19
+
 ### Added
 
 - Ctrl+click from a Vue component tag in a Blade view to its `.vue` file.
