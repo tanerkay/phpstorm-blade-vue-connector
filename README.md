@@ -37,7 +37,7 @@ PhpStorm 2025.3 or newer, with bundled Blade, JavaScript and Vue.js plugins enab
 
 ```shell
 ./gradlew test           # tests against PhpStorm 2026.2
-./gradlew verifyPlugin   # Plugin Verifier: PhpStorm 2025.3, 2026.1, 2026.2
+./gradlew verifyPlugin   # Plugin Verifier: PhpStorm 2025.3 to 2026.3
 ./gradlew buildPlugin    # build/distributions/*.zip
 ./gradlew runIde         # a sandboxed PhpStorm with the plugin installed
 ```

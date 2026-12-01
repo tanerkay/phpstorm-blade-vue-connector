@@ -102,6 +102,7 @@ intellijPlatform {
             create(IntelliJPlatformType.PhpStorm, "2025.3.6.1")
             create(IntelliJPlatformType.PhpStorm, "2026.1.5")
             create(IntelliJPlatformType.PhpStorm, "2026.2.2")
+            create(IntelliJPlatformType.PhpStorm, "2026.3.0.1")
         }
     }
 }
